@@ -1,6 +1,3 @@
-Welcome to the tempus wiki!
-
-# tempus
 # To-do
 
 ## High prio
