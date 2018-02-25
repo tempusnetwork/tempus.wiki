@@ -6,7 +6,7 @@
 * Why would anyone forward others pings? Only incentivized to forward own pings (to get highest uptime)
 
 ## Medium prio
-
+* Check out what happens when several nodes use same pubkey (for ex by setting config gen_rand_addr = False and firing up multiple instances)
 * Malicious intent on ?addr and ?redistributions in URL query
 * Figure out proper consensus mechanism, including reference to previous hash (and potential collisions)
 * Need to add rogue client which tries to attack the network in as many ways as possible
