@@ -1,6 +1,6 @@
 ## High prio
 
-- [ ] Re-adapt mutual_add to use signatures or pubkey validation
+- [X] Re-adapt mutual_add to use signatures or pubkey validation
 - [ ] Fix the chain: Limit to X months or whatever, relay chain to new peers, smart update when offline for 10 hrs etc 
 - [ ] Write out complete blockception protocol together with timestamp
 - [ ] Why would anyone forward others pings? Only incentivized to forward own pings (to get highest uptime)
@@ -14,7 +14,7 @@
 
 ## Rest
 
-- [ ] Fix all too broad excepts..
+- [X] Fix all too broad excepts..
 - [ ] Make more secure way of retrieving private key
 - [ ] Fix repeated redundant rehashing done for retrieving hash list with hash()
 - [ ] Smarter rehashing (C or C++) + mining + similarity score validation
