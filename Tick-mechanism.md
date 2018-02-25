@@ -1,6 +1,5 @@
 # Tick mechanism
 * The idea is that anyone who publishes a tick candidate, can participate to be the winning tick
-* However, only one tick out of potentially thousands published, will be chosen to be forged
 * The idea is inspired by how conception works in nature, an egg being fertilized
 * This allows to choose a high-fitness tick, which fulfills a certain number of selection criteria
 
@@ -17,5 +16,7 @@
 **Another mechanism to be added is timestamping** 
 * Each tick is forged programatically every 30 min
 * This allows for collection of any amount of candidate ticks within a set 30 minute time frame
+* The set of ticks loop around. So there is a max amount of ticks and the oldest one gets overwritten by newest one 
+  * This is to discount the effect of "oldest wins", essentially forcing a renewal of uptime effort say every 3 months
 * To make this possible, an un-gameable timestamping mechanism needs to be chosen
-* For example, a variant of choosing the median timestamp of all previous / current collects
+  * For example, a variant of choosing the median timestamp of all previous / current collects
