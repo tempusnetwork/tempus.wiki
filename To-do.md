@@ -1,5 +1,3 @@
-# To-do
-
 ## High prio
 
 * Re-adapt mutual_add to use signatures or pubkey validation
