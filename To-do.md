@@ -16,7 +16,7 @@
 
 - [ ] Make more secure way of retrieving private key
 - [ ] Fix repeated redundant rehashing done for retrieving hash list with hash()
-- [ ] Smarter rehashing (C or C++) + mining + similarity score validation
+- [ ] Smarter hashing (C or C++) + mining + similarity score validation
 - [ ] Smarter genesis hash/structure
 - [ ] Sanitize input/better schema validation
 - [ ] Dns seed
