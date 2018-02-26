@@ -1,23 +1,21 @@
 ## High prio
 
-- [ ] Fix chain: Limit to X months, relay chain to new peers, smart update when offline for 10 hrs
-- [ ] Write out complete blockception protocol together with timestamp
+- [ ] Fix chain: Limit length, relay to new/stale peers, genesis hash, consensus mechanism
+- [ ] Write out complete ticking and timestamp protocol
 - [ ] Why would anyone forward others pings? Only incentivized to forward own pings
 
 ## Medium prio
 - [ ] Check several nodes use same pubkey (set config gen_rand_addr = False and run multiple)
 - [ ] Malicious intent on ?addr and ?redistributions in URL query
-- [ ] Consensus mechanism, including reference to previous hash (and potential collisions)
-- [ ] Need to add rogue client which tries to attack the network in as many ways as possible
-- [ ] What if rogue peer sends fake port? Can do a mirror ddos?
-- [ ] testing! 
+- [ ] What if rogue peer sends fake port? Can do a ddos reflection attack?
+- [ ] Rogue client
+- [ ] Unit tests
 
 ## Rest
 
 - [ ] Make more secure way of retrieving private key
 - [ ] Fix repeated redundant rehashing done for retrieving hash list with hash()
 - [ ] Smarter hashing (C or C++) + mining + similarity score validation
-- [ ] Smarter genesis hash/structure
 - [ ] Sanitize input/better schema validation
 - [ ] Dns seed
 - [ ] Remove fullpeers
