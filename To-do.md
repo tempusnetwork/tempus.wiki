@@ -1,6 +1,6 @@
 ## High prio
 
-- [ ] Fix the chain: Limit to X months or whatever, relay chain to new peers, smart update when offline for 10 hrs etc 
+- [ ] Fix chain: Limit to X months, relay chain to new peers, smart update when offline for 10 hrs
 - [ ] Write out complete blockception protocol together with timestamp
 - [ ] Why would anyone forward others pings? Only incentivized to forward own pings (to get highest uptime)
 
