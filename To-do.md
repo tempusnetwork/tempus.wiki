@@ -1,7 +1,7 @@
 ## High prio
 
 - [ ] Fix chain: Limit length, relay to new/stale peers, genesis hash, consensus mechanism
-- [ ] Write out complete ticking and timestamp protocol
+- [ ] Write out complete ticking and timestamp protocol - can we remove scoring mech?
 - [ ] Why would anyone forward others pings? Only incentivized to forward own pings
 
 ## Medium prio
