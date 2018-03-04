@@ -8,6 +8,7 @@
 * Inclusion of previous block's uptime proofs
 * 50% voted-to-be-new-peer mechanism
 * Network takeover / 51% attack not possible by spinning up botnet
+* Fairness of pings: if you were up at time X and can prove it, you must be included
 ## Consensus 
 * Clear way for entire network to accept winning block
 * Clear consensus mechanism in case of simultaneous/conflicting block solutions 
