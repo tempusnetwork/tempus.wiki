@@ -1,3 +1,4 @@
+Criteria
 * Incentive to prove one has a functioning node every X minutes 
 * Incentive to include/share other's uptime proofs 
 * Clear way for entire network to accept winning block
