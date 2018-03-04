@@ -1,8 +1,17 @@
-Criteria
+# Criteria
+## Incentives
 * Incentive to prove one has a functioning node every X minutes 
 * Incentive to include/share other's uptime proofs 
+* Incentive to create winning block
+* Incentive for continuous service toward the network (eg. by cutting off the past, looping around) 
+## Safety against attacks
+* Inclusion of previous block's uptime proofs
+* 50% voted-to-be-new-peer mechanism
+* Network takeover / 51% attack not possible by spinning up botnet
+## Consensus 
 * Clear way for entire network to accept winning block
 * Clear consensus mechanism in case of simultaneous/conflicting block solutions 
-* Batching for scalability
-* Incentive to create winning block
 * Data-structure with clear and consistent global overview of every participating node's uptime 
+## Scalability 
+* Batching for scalability
+* 1 node? 10 nodes? 10k nodes? 10 million nodes? 
