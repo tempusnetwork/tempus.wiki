@@ -3,6 +3,8 @@
 * Incentive to prove one has a functioning node every X minutes 
 * Incentive to include/share other's uptime proofs 
 * Incentive to create winning block
+* Incentive to reuse your mining address, ideally over several nodes, over creating many addresses
+ * This makes for public accountability
 * Incentive for continuous service toward the network (eg. by cutting off the past, looping around) 
 ## Safety against attacks
 * Inclusion of previous block's uptime proofs
